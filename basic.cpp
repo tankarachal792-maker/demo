@@ -52,4 +52,5 @@ int main(){
     }
 }
 while(choice!=4);
+while(choice);
 }
