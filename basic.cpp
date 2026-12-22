@@ -45,12 +45,11 @@ int main(){
         }
         break;
         case 4:
-        cout<<"\n thank you for using our bank!";
+        cout<<"\n thank you ";
         break;
         default:
         cout<<"\n invalid choice!";
     }
 }
 while(choice!=4);
-while(choice);
 }
